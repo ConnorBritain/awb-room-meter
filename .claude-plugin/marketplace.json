@@ -1,0 +1,12 @@
+{
+  "name": "awb-room-meter",
+  "owner": { "name": "Connor England" },
+  "metadata": { "description": "The token reporter for the AI Workflow Builders build room." },
+  "plugins": [
+    {
+      "name": "room-meter",
+      "source": "./plugins/room-meter",
+      "description": "Sends your Claude Code token counts to the AI Workflow Builders build room. Counts only: no prompts, code or file paths."
+    }
+  ]
+}
